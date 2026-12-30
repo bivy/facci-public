@@ -1,0 +1,67 @@
+{
+ "version": "1.0",
+ "at": 1798654800.0,
+ "machine": "MacBook Air",
+ "executor": {
+  "state": "running",
+  "since": 1798395600.0,
+  "last_pass_at": 1798654799.0,
+  "paused_by": null,
+  "paused_at": null
+ },
+ "load": {
+  "at": 1798654794.0,
+  "cpu_cores": 0.8,
+  "cpu_total": 10,
+  "cpu_target_pct": 80,
+  "memory_gb": 9.1,
+  "memory_target_gb": 24.5,
+  "memory_stop_gb": 25.5,
+  "memory_total_gb": 32.0,
+  "memory_pressure": 1,
+  "core_wait": {
+   "ratio": 0.1,
+   "source": "busy",
+   "level": null
+  },
+  "disk_free_gb": 277.0,
+  "disk_total_gb": 926.0
+ },
+ "guards": {
+  "low_disk": {
+   "active": false,
+   "text": "Clear",
+   "free_gb": 277.0,
+   "hold_gb": 25,
+   "resume_gb": 35
+  },
+  "memory_pressure": {
+   "active": false,
+   "text": "Clear",
+   "level": 1
+  }
+ },
+ "counts": {
+  "running": 0,
+  "queued": 0
+ },
+ "devices": [
+  {
+   "kind": "emulator",
+   "title": "Emulator",
+   "count": 1,
+   "held": 0,
+   "holders": []
+  },
+  {
+   "kind": "simulator",
+   "title": "Simulator",
+   "count": 1,
+   "held": 0,
+   "holders": []
+  }
+ ],
+ "running": [],
+ "queued": [],
+ "recent": []
+}

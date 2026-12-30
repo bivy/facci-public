@@ -1,0 +1,154 @@
+{
+ "since": 1798568400.0,
+ "until": 1798654800.0,
+ "step_seconds": 3600,
+ "cpu_total": 10,
+ "memory_total_gb": 32.0,
+ "disk_total_gb": 926.0,
+ "points": [
+  {
+   "at": 1798568400.0,
+   "cpu_cores": 1.0,
+   "memory_gb": 10.5,
+   "disk_free_gb": 290.0
+  },
+  {
+   "at": 1798572000.0,
+   "cpu_cores": 1.0,
+   "memory_gb": 10.5,
+   "disk_free_gb": 289.4
+  },
+  {
+   "at": 1798575600.0,
+   "cpu_cores": 2.0,
+   "memory_gb": 12.0,
+   "disk_free_gb": 288.9
+  },
+  {
+   "at": 1798579200.0,
+   "cpu_cores": 1.0,
+   "memory_gb": 10.5,
+   "disk_free_gb": 288.4
+  },
+  {
+   "at": 1798582800.0,
+   "cpu_cores": 1.0,
+   "memory_gb": 10.5,
+   "disk_free_gb": 287.8
+  },
+  {
+   "at": 1798586400.0,
+   "cpu_cores": 1.0,
+   "memory_gb": 10.5,
+   "disk_free_gb": 287.2
+  },
+  {
+   "at": 1798590000.0,
+   "cpu_cores": 1.0,
+   "memory_gb": 10.5,
+   "disk_free_gb": 286.7
+  },
+  {
+   "at": 1798593600.0,
+   "cpu_cores": 2.0,
+   "memory_gb": 12.0,
+   "disk_free_gb": 286.1
+  },
+  {
+   "at": 1798597200.0,
+   "cpu_cores": 4.0,
+   "memory_gb": 15.0,
+   "disk_free_gb": 285.6
+  },
+  {
+   "at": 1798600800.0,
+   "cpu_cores": 6.0,
+   "memory_gb": 18.0,
+   "disk_free_gb": 285.1
+  },
+  {
+   "at": 1798604400.0,
+   "cpu_cores": 7.0,
+   "memory_gb": 19.5,
+   "disk_free_gb": 284.5
+  },
+  {
+   "at": 1798608000.0,
+   "cpu_cores": 5.0,
+   "memory_gb": 16.5,
+   "disk_free_gb": 283.9
+  },
+  {
+   "at": 1798611600.0,
+   "cpu_cores": 4.0,
+   "memory_gb": 15.0,
+   "disk_free_gb": 283.4
+  },
+  {
+   "at": 1798615200.0,
+   "cpu_cores": 7.0,
+   "memory_gb": 19.5,
+   "disk_free_gb": 282.9
+  },
+  {
+   "at": 1798618800.0,
+   "cpu_cores": 8.0,
+   "memory_gb": 21.0,
+   "disk_free_gb": 282.3
+  },
+  {
+   "at": 1798622400.0,
+   "cpu_cores": 6.0,
+   "memory_gb": 18.0,
+   "disk_free_gb": 281.8
+  },
+  {
+   "at": 1798626000.0,
+   "cpu_cores": 5.0,
+   "memory_gb": 16.5,
+   "disk_free_gb": 281.2
+  },
+  {
+   "at": 1798629600.0,
+   "cpu_cores": 3.0,
+   "memory_gb": 13.5,
+   "disk_free_gb": 280.6
+  },
+  {
+   "at": 1798633200.0,
+   "cpu_cores": 4.0,
+   "memory_gb": 15.0,
+   "disk_free_gb": 280.1
+  },
+  {
+   "at": 1798636800.0,
+   "cpu_cores": 6.0,
+   "memory_gb": 18.0,
+   "disk_free_gb": 279.6
+  },
+  {
+   "at": 1798640400.0,
+   "cpu_cores": 8.0,
+   "memory_gb": 21.0,
+   "disk_free_gb": 279.0
+  },
+  {
+   "at": 1798644000.0,
+   "cpu_cores": 7.0,
+   "memory_gb": 19.5,
+   "disk_free_gb": 278.4
+  },
+  {
+   "at": 1798647600.0,
+   "cpu_cores": 5.0,
+   "memory_gb": 16.5,
+   "disk_free_gb": 277.9
+  },
+  {
+   "at": 1798651200.0,
+   "cpu_cores": 7.0,
+   "memory_gb": 19.5,
+   "disk_free_gb": 277.4
+  }
+ ]
+}

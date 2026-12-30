@@ -1,0 +1,115 @@
+{
+ "at": 1798654800.0,
+ "free_bytes": 297426550784,
+ "held_bytes": 17900000000,
+ "totals": [
+  {
+   "kind": "build",
+   "title": "Build folders of project copies",
+   "count": 6,
+   "bytes": 9800000000
+  },
+  {
+   "kind": "cache",
+   "title": "Shared caches",
+   "count": 2,
+   "bytes": 5500000000
+  },
+  {
+   "kind": "output",
+   "title": "Output of finished jobs",
+   "count": 3,
+   "bytes": 1900000000
+  },
+  {
+   "kind": "temporary",
+   "title": "Temporary files of running jobs",
+   "count": 2,
+   "bytes": 700000000
+  }
+ ],
+ "largest": [
+  {
+   "kind": "cache",
+   "title": "Shared cache: gradle",
+   "path": "/Users/x/.facci/runner/executor/cache/gradle",
+   "job": null,
+   "project": null,
+   "bytes": 4200000000,
+   "used_at": 1798654799.0,
+   "in_use": true,
+   "unused_copy": false,
+   "delete_at": null,
+   "can_free": false
+  },
+  {
+   "kind": "build",
+   "title": "Build folder: shop-app, 8671",
+   "path": "/Users/x/.facci/runner/executor/build/shop-app-3f2a",
+   "job": null,
+   "project": "shop-app",
+   "bytes": 2300000000,
+   "used_at": 1798654500.0,
+   "in_use": false,
+   "unused_copy": false,
+   "delete_at": null,
+   "can_free": false
+  },
+  {
+   "kind": "build",
+   "title": "Build folder: shop-app, 8540",
+   "path": "/Users/x/.facci/runner/executor/build/shop-app-91c0",
+   "job": null,
+   "project": "shop-app",
+   "bytes": 2100000000,
+   "used_at": 1798136400.0,
+   "in_use": false,
+   "unused_copy": true,
+   "delete_at": null,
+   "can_free": false
+  },
+  {
+   "kind": "output",
+   "title": "Output of job 808, import_photos.py",
+   "path": "/Users/x/.facci/runner/executor/out/808",
+   "job": 808,
+   "project": "notes",
+   "bytes": 1860000000,
+   "used_at": 1798653600.0,
+   "in_use": false,
+   "unused_copy": false,
+   "delete_at": 1798740000.0,
+   "can_free": true
+  }
+ ],
+ "places": {
+  "since": 1798050000.0,
+  "rows": [
+   {
+    "type": "android-build",
+    "title": "Android build",
+    "place": "~/.android",
+    "jobs": 17
+   },
+   {
+    "type": "script",
+    "title": "Script",
+    "place": "~/.npm",
+    "jobs": 6
+   },
+   {
+    "type": "script",
+    "title": "Script",
+    "place": "~/Pictures/import",
+    "jobs": 1
+   }
+  ]
+ },
+ "unwatched_types": [
+  {
+   "type": "web-tests",
+   "reason": "headless Chrome has its own sandbox",
+   "at": 1798222800.0
+  }
+ ]
+}

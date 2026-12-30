@@ -1,0 +1,34 @@
+{
+ "gradle": {
+  "tools": ["gradlew", "gradle"],
+  "alone": true,
+  "env": {"GRADLE_USER_HOME": "{cache:gradle}"},
+  "env_add": {"GRADLE_OPTS": "-Djava.io.tmpdir={cache:gradle-tmp}"},
+  "writes": ["{home}/.android"]
+ },
+ "xcode": {
+  "tools": ["xcodebuild"],
+  "alone": true,
+  "when": ["-scheme", "-testProductsPath", "-xctestrun"],
+  "options": [["-derivedDataPath", "{build}/xcode"]],
+  "writes": ["{home}/Library/Caches/org.swift.swiftpm", "{home}/Library/org.swift.swiftpm", "{home}/Library/Developer/CoreSimulator"]
+ },
+ "swift": {
+  "tools": ["swift"],
+  "alone": true,
+  "writes": ["{home}/Library/Caches/org.swift.swiftpm", "{home}/Library/org.swift.swiftpm", "{home}/.cache/clang"]
+ },
+ "python": {
+  "tools": ["python*", "pytest", "mypy", "tox", "uv", "pip*"],
+  "env": {"PIP_CACHE_DIR": "{cache:pip}", "UV_CACHE_DIR": "{cache:uv}"}
+ },
+ "npm": {
+  "tools": ["npm", "npx"],
+  "env": {"npm_config_cache": "{cache:npm}"}
+ },
+ "pnpm": {
+  "tools": ["pnpm", "pnpx"],
+  "writes": ["{home}/Library/pnpm", "{home}/Library/Caches/pnpm", "{home}/.local/share/pnpm", "{home}/.cache/pnpm"]
+ },
+ "script": {}
+}

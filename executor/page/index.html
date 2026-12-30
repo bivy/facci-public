@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Executor</title>
+<style>
+:root{color-scheme:light dark;--panel:light-dark(#fff,#161b22);--panel-2:light-dark(#f0f2f5,#1d232c);--line:light-dark(#e2e5ea,#29303a);--blue:light-dark(#1f5fcf,#6c9ef7)}
+*{box-sizing:border-box}
+body{margin:0;padding:14px 20px 40px;font:14px/1.45 -apple-system,system-ui,sans-serif;background:light-dark(#f4f5f7,#0d1015);color:light-dark(#15191f,#e6e9ee)}
+main{max-width:1400px;margin:0 auto}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin:0 0 16px;box-shadow:light-dark(0 1px 3px rgb(16 24 40/.09),none)}
+.card h2{margin:0 0 4px;font-size:16px}
+executor-status{margin:0 2px 14px}
+[role=tablist]{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:16px;overflow-x:auto}
+[role=tab]{font:inherit;color:inherit;background:none;border:0;border-bottom:2px solid transparent;border-radius:6px 6px 0 0;padding:8px 13px;white-space:nowrap;cursor:pointer}
+[role=tab]:hover{background:var(--panel-2)}
+[role=tab][aria-selected=true]{border-bottom-color:var(--blue);color:var(--blue);font-weight:600}
+:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+@media(max-width:560px){body{padding:10px 8px 30px}.card{padding:12px}[role=tab]{padding:8px 10px}}
+</style>
+</head>
+<body>
+<main>
+<executor-status src="/api/state"></executor-status>
+<executor-load class="card" src="/api/state"></executor-load>
+<div role="tablist" aria-label="Executor"></div>
+<div role="tabpanel" id="panel" tabindex="-1"></div>
+</main>
+<template id="now" title="Now">
+<section class="card" aria-label="Executor">
+<h2>Executor</h2>
+<executor-load src="/api/load"></executor-load>
+<executor-running src="/api/state"></executor-running>
+</section>
+<executor-queue class="card" src="/api/state"></executor-queue>
+<executor-recent class="card" src="/api/state"></executor-recent>
+</template>
+<template id="types" title="Job types"><executor-types class="card" src="/api/types"></executor-types></template>
+<template id="disk" title="Disk"><executor-disk class="card" src="/api/disk"></executor-disk></template>
+<template id="settings" title="Settings">
+<executor-capacity class="card" src="/api/settings"></executor-capacity>
+<executor-guards class="card" src="/api/settings"></executor-guards>
+<executor-admission class="card" src="/api/settings"></executor-admission>
+<executor-schedule class="card" src="/api/settings"></executor-schedule>
+</template>
+<script type="module">
+import '/page/parts.js';
+const tabs = [...document.querySelectorAll('template')], bar = document.querySelector('[role=tablist]'), panel = document.getElementById('panel');
+bar.append(...tabs.map(tab => Object.assign(document.createElement('button'), { role: 'tab', textContent: tab.title, onclick: () => { location.hash = tab.id; } })));
+bar.addEventListener('keydown', event => {
+  const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key], at = [...bar.children].indexOf(event.target);
+  if (step) bar.children[(at + step + tabs.length) % tabs.length].click(), bar.children[(at + step + tabs.length) % tabs.length].focus();
+});
+function show() {
+  const chosen = tabs.find(tab => `#${tab.id}` === location.hash) ?? tabs[0];  // the address keeps the tab through a reload
+  tabs.forEach((tab, i) => { bar.children[i].setAttribute('aria-selected', tab === chosen); bar.children[i].tabIndex = tab === chosen ? 0 : -1; });
+  panel.setAttribute('aria-label', chosen.title);
+  panel.replaceChildren(chosen.content.cloneNode(true));  // only the open tab's parts read their data
+}
+addEventListener('hashchange', show);
+show();
+</script>
+</body>
+</html>

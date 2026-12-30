@@ -1,0 +1,134 @@
+{
+ "id": 812,
+ "state": "running",
+ "title": "Android build",
+ "type": "android-build",
+ "class": "checks",
+ "parent": null,
+ "resource_key": "debug",
+ "project": "shop-app",
+ "added_by": {
+  "agent": "Claude",
+  "session": "Fix login screen"
+ },
+ "labels": [
+  {
+   "name": "ticket",
+   "text": "Ticket 8671",
+   "url": "https://example.com/tickets/8671"
+  },
+  {
+   "name": "pull request",
+   "text": "PR 8702",
+   "url": "https://example.com/pulls/8702"
+  }
+ ],
+ "added_at": 1798654500.0,
+ "started_at": 1798654548.0,
+ "finished_at": null,
+ "usual": {
+  "seconds": 360,
+  "runs": 12,
+  "from": "key"
+ },
+ "wait": null,
+ "exit_code": null,
+ "raised": null,
+ "detail": null,
+ "devices": {
+  "emulator": 1
+ },
+ "cores": {
+  "declared": 4,
+  "planned": 3.4,
+  "used": null
+ },
+ "memory_gb": {
+  "declared": 12,
+  "planned": 6.1,
+  "used": null
+ },
+ "places": [
+  "~/.android"
+ ],
+ "project_root": "/Users/x/work/shop-app-tickets/8671",
+ "cwd": "/Users/x/work/shop-app-tickets/8671",
+ "command": [
+  "./gradlew",
+  "assembleDebug"
+ ],
+ "attempt": 1,
+ "folders": [
+  {
+   "kind": "work",
+   "name": null,
+   "path": "/Users/x/work/shop-app-tickets/8671",
+   "shared": false,
+   "bytes": null,
+   "delete_at": null,
+   "freed_at": null
+  },
+  {
+   "kind": "temporary",
+   "name": null,
+   "path": "/Users/x/.facci/runner/executor/tmp/812",
+   "shared": false,
+   "bytes": 600000000,
+   "delete_at": null,
+   "freed_at": null
+  },
+  {
+   "kind": "output",
+   "name": null,
+   "path": "/Users/x/work/shop-app-tickets/8671/app/build",
+   "shared": false,
+   "bytes": 1100000000,
+   "delete_at": null,
+   "freed_at": null
+  },
+  {
+   "kind": "cache",
+   "name": "gradle",
+   "path": "/Users/x/.facci/runner/executor/cache/gradle",
+   "shared": true,
+   "bytes": 4200000000,
+   "delete_at": null,
+   "freed_at": null
+  }
+ ],
+ "watched": "watched",
+ "log": "/Users/x/.facci/runner/executor/data/logs/812/log",
+ "events": [
+  {
+   "at": 1798654500.0,
+   "kind": "submitted",
+   "detail": null
+  },
+  {
+   "at": 1798654548.0,
+   "kind": "claimed",
+   "detail": "attempt 1"
+  },
+  {
+   "at": 1798654549.0,
+   "kind": "device-booting",
+   "detail": "emulator phone-1"
+  },
+  {
+   "at": 1798654586.0,
+   "kind": "device-up",
+   "detail": "emulator phone-1 emulator-5554"
+  },
+  {
+   "at": 1798654587.0,
+   "kind": "started",
+   "detail": "attempt 1, process group 4711"
+  }
+ ],
+ "can": {
+  "cancel": true,
+  "free": false,
+  "raise": false,
+  "lower": false
+ }
+}

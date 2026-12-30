@@ -1,0 +1,6 @@
+{
+ "render": {
+  "tools": ["render.py"],
+  "env": {"RENDER_CACHE": "{cache:render}"}
+ }
+}

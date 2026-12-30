@@ -1,0 +1,22 @@
+# A job that starts at once, and wrote elsewhere
+executor: job 812 queued: android-build, key debug; 4 cores, 12 GB declared; usually 6 min
+executor: job 812 started after 1 s
+executor: job 812 passed in 6 min; exit 0
+executor: output: /Users/x/.facci/runner/executor/out/812, 1.1 GB, until Dec 31 18:20
+executor: also wrote outside its folders: ~/.android
+
+# A job that waits longer than 100 s; exit 75
+executor: job 816 queued: iphone-build, key debug; 6 cores, 12 GB declared; usually 7 min
+executor: job 816 waits, 1st in the queue: needs 8 GB, 5 GB is free
+executor: job 816 still waits after 100 s and keeps its place; nothing failed (exit 75). With no waiter for 15 min it is cancelled
+executor: wait again with: python3 /Users/x/.facci/runner/executor/code/heavy_slots.py attach 816
+
+# A failed job, and one cancelled in the queue
+executor: job 808 failed in 9 min; exit 1; log: /Users/x/.facci/runner/executor/data/logs/808/log
+executor: job 807 was cancelled: no waiter for 15 min
+
+# Low disk
+executor: job 818 waits, 1st in the queue: 18.2 GB free, new jobs start at 35 GB; the cleanup freed 3.1 GB; largest held: cache gradle 4.2 GB, build folder of shop-app 2.3 GB
+
+# The type broke under the watcher; the session runs it again itself
+executor: job 819 failed under the write watcher (web-tests has a sandbox of its own); this type now runs unwatched: run it again

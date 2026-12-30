@@ -1,0 +1,383 @@
+{
+ "version": "1.0",
+ "at": 1798654800.0,
+ "machine": "MacBook Air",
+ "executor": {
+  "state": "stopped",
+  "since": null,
+  "last_pass_at": 1798649400.0,
+  "paused_by": null,
+  "paused_at": null
+ },
+ "load": null,
+ "guards": {
+  "low_disk": {
+   "active": null,
+   "text": "Not known: no reading",
+   "free_gb": null,
+   "hold_gb": 25,
+   "resume_gb": 35
+  },
+  "memory_pressure": {
+   "active": null,
+   "text": "Not known: no reading",
+   "level": null
+  }
+ },
+ "counts": {
+  "running": 0,
+  "queued": 2
+ },
+ "devices": [
+  {
+   "kind": "emulator",
+   "title": "Emulator",
+   "count": 1,
+   "held": 0,
+   "holders": []
+  },
+  {
+   "kind": "simulator",
+   "title": "Simulator",
+   "count": 1,
+   "held": 0,
+   "holders": []
+  }
+ ],
+ "running": [],
+ "queued": [
+  {
+   "id": 816,
+   "state": "queued",
+   "title": "iPhone build",
+   "type": "iphone-build",
+   "class": "checks",
+   "parent": null,
+   "resource_key": "debug",
+   "project": "shop-app",
+   "added_by": {
+    "agent": "Claude",
+    "session": "Fix login screen"
+   },
+   "labels": [
+    {
+     "name": "ticket",
+     "text": "Ticket 8671",
+     "url": "https://example.com/tickets/8671"
+    },
+    {
+     "name": "pull request",
+     "text": "PR 8702",
+     "url": "https://example.com/pulls/8702"
+    }
+   ],
+   "added_at": 1798654680.0,
+   "started_at": null,
+   "finished_at": null,
+   "usual": {
+    "seconds": 420,
+    "runs": 9,
+    "from": "key"
+   },
+   "wait": {
+    "kind": "memory",
+    "reason": "needs 8 GB, 5 GB is free",
+    "seconds": 120,
+    "place": 1
+   },
+   "exit_code": null,
+   "raised": {
+    "by": "page",
+    "at": 1798654740.0
+   },
+   "detail": null,
+   "devices": {
+    "simulator": 1
+   },
+   "cores": {
+    "declared": 6,
+    "planned": 5.1,
+    "used": null
+   },
+   "memory_gb": {
+    "declared": 12,
+    "planned": 8.0,
+    "used": null
+   },
+   "places": []
+  },
+  {
+   "id": 817,
+   "state": "queued",
+   "title": "Python tests",
+   "type": "python-tests",
+   "class": "checks",
+   "parent": null,
+   "resource_key": "200",
+   "project": "tools",
+   "added_by": {
+    "agent": null,
+    "session": null
+   },
+   "labels": [],
+   "added_at": 1798654780.0,
+   "started_at": null,
+   "finished_at": null,
+   "usual": {
+    "seconds": 60,
+    "runs": 14,
+    "from": "key"
+   },
+   "wait": {
+    "kind": "memory",
+    "reason": "needs 8 GB, 5 GB is free; held for job 816 ahead",
+    "seconds": 20,
+    "place": 2
+   },
+   "exit_code": null,
+   "raised": null,
+   "detail": null,
+   "devices": {},
+   "cores": {
+    "declared": 2,
+    "planned": 2.6,
+    "used": null
+   },
+   "memory_gb": {
+    "declared": 3,
+    "planned": 0.8,
+    "used": null
+   },
+   "places": []
+  }
+ ],
+ "recent": [
+  {
+   "id": 811,
+   "state": "succeeded",
+   "title": "iPhone build",
+   "type": "iphone-build",
+   "class": "checks",
+   "parent": null,
+   "resource_key": "debug",
+   "project": "shop-app",
+   "added_by": {
+    "agent": "Claude",
+    "session": "Fix login screen"
+   },
+   "labels": [
+    {
+     "name": "ticket",
+     "text": "Ticket 8671",
+     "url": "https://example.com/tickets/8671"
+    },
+    {
+     "name": "pull request",
+     "text": "PR 8702",
+     "url": "https://example.com/pulls/8702"
+    }
+   ],
+   "added_at": 1798653300.0,
+   "started_at": 1798653510.0,
+   "finished_at": 1798654210.0,
+   "usual": {
+    "seconds": 420,
+    "runs": 9,
+    "from": "key"
+   },
+   "wait": null,
+   "exit_code": 0,
+   "raised": null,
+   "detail": null,
+   "devices": {},
+   "cores": {
+    "declared": 6,
+    "planned": 5.1,
+    "used": 4.3
+   },
+   "memory_gb": {
+    "declared": 12,
+    "planned": 8.0,
+    "used": 7.6
+   },
+   "places": []
+  },
+  {
+   "id": 810,
+   "state": "succeeded",
+   "title": "Swift tests",
+   "type": "swift-tests",
+   "class": "child",
+   "parent": 811,
+   "resource_key": null,
+   "project": "shop-app",
+   "added_by": {
+    "agent": "Claude",
+    "session": "Fix login screen"
+   },
+   "labels": [
+    {
+     "name": "ticket",
+     "text": "Ticket 8671",
+     "url": "https://example.com/tickets/8671"
+    },
+    {
+     "name": "pull request",
+     "text": "PR 8702",
+     "url": "https://example.com/pulls/8702"
+    }
+   ],
+   "added_at": 1798654020.0,
+   "started_at": 1798654022.0,
+   "finished_at": 1798654150.0,
+   "usual": {
+    "seconds": 130,
+    "runs": 11,
+    "from": "key"
+   },
+   "wait": null,
+   "exit_code": 0,
+   "raised": null,
+   "detail": null,
+   "devices": {},
+   "cores": {
+    "declared": 2,
+    "planned": 2.2,
+    "used": 2.1
+   },
+   "memory_gb": {
+    "declared": 4,
+    "planned": 2.4,
+    "used": 2.2
+   },
+   "places": []
+  },
+  {
+   "id": 809,
+   "state": "succeeded",
+   "title": "Python tests",
+   "type": "python-tests",
+   "class": "checks",
+   "parent": null,
+   "resource_key": "full",
+   "project": "shop-app",
+   "added_by": {
+    "agent": "Claude",
+    "session": "Fix login screen"
+   },
+   "labels": [
+    {
+     "name": "ticket",
+     "text": "Ticket 8671",
+     "url": "https://example.com/tickets/8671"
+    },
+    {
+     "name": "pull request",
+     "text": "PR 8702",
+     "url": "https://example.com/pulls/8702"
+    }
+   ],
+   "added_at": 1798653600.0,
+   "started_at": 1798653780.0,
+   "finished_at": 1798654080.0,
+   "usual": {
+    "seconds": 312,
+    "runs": 19,
+    "from": "key"
+   },
+   "wait": null,
+   "exit_code": 0,
+   "raised": null,
+   "detail": null,
+   "devices": {},
+   "cores": {
+    "declared": 4,
+    "planned": 2.9,
+    "used": 2.9
+   },
+   "memory_gb": {
+    "declared": 6,
+    "planned": 3.0,
+    "used": 1.2
+   },
+   "places": []
+  },
+  {
+   "id": 808,
+   "state": "failed",
+   "title": "Script: import_photos.py",
+   "type": "script",
+   "class": "checks",
+   "parent": null,
+   "resource_key": null,
+   "project": "notes",
+   "added_by": {
+    "agent": "Codex",
+    "session": "Photo import"
+   },
+   "labels": [],
+   "added_at": 1798653060.0,
+   "started_at": 1798653060.0,
+   "finished_at": 1798653600.0,
+   "usual": null,
+   "wait": null,
+   "exit_code": 1,
+   "raised": null,
+   "detail": "exit code 1: OSError: [Errno 28] No space left on device",
+   "devices": {},
+   "cores": {
+    "declared": 1,
+    "planned": 1,
+    "used": 0.6
+   },
+   "memory_gb": {
+    "declared": 1,
+    "planned": 1,
+    "used": 0.4
+   },
+   "places": [
+    "~/.npm",
+    "~/Pictures/import"
+   ]
+  },
+  {
+   "id": 807,
+   "state": "cancelled",
+   "title": "Web tests",
+   "type": "web-tests",
+   "class": "checks",
+   "parent": null,
+   "resource_key": null,
+   "project": "notes",
+   "added_by": {
+    "agent": null,
+    "session": null
+   },
+   "labels": [],
+   "added_at": 1798652400.0,
+   "started_at": 1798652410.0,
+   "finished_at": 1798652500.0,
+   "usual": {
+    "seconds": 150,
+    "runs": 3,
+    "from": "type"
+   },
+   "wait": null,
+   "exit_code": 143,
+   "raised": null,
+   "detail": "by page",
+   "devices": {},
+   "cores": {
+    "declared": 2,
+    "planned": 2,
+    "used": 1.8
+   },
+   "memory_gb": {
+    "declared": 4,
+    "planned": 4,
+    "used": 1.1
+   },
+   "places": []
+  }
+ ]
+}

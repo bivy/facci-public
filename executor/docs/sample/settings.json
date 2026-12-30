@@ -1,0 +1,200 @@
+{
+ "at": 1798654800.0,
+ "capacity": [
+  {
+   "name": "cpu_target_pct",
+   "title": "CPU target",
+   "value": 80,
+   "unit": "%",
+   "now": 70,
+   "note": "new jobs wait above it",
+   "low": 1,
+   "high": 150
+  },
+  {
+   "name": "target_line_gb",
+   "title": "Memory target",
+   "value": 24.5,
+   "unit": "GB",
+   "now": 19.5,
+   "note": "new jobs wait above it",
+   "low": 4,
+   "high": 32
+  },
+  {
+   "name": "stop_line_gb",
+   "title": "Memory stop",
+   "value": 25.5,
+   "unit": "GB",
+   "now": 19.5,
+   "note": "nothing starts above it",
+   "low": 4,
+   "high": 32
+  }
+ ],
+ "devices": [
+  {
+   "kind": "emulator",
+   "title": "Emulators at once",
+   "count": 1,
+   "running": 1,
+   "low": 1,
+   "high": 16
+  },
+  {
+   "kind": "simulator",
+   "title": "Simulators at once",
+   "count": 1,
+   "running": 0,
+   "low": 1,
+   "high": 16
+  }
+ ],
+ "guards": {
+  "low_disk": {
+   "active": false,
+   "text": "Clear",
+   "free_gb": 277.0,
+   "hold_gb": 25,
+   "resume_gb": 35
+  },
+  "memory_pressure": {
+   "active": false,
+   "text": "Clear",
+   "level": 1
+  }
+ },
+ "admission": {
+  "classes": [
+   {
+    "type": "android-build",
+    "title": "Android build",
+    "resource_key": "debug",
+    "project": "shop-app",
+    "declared": {
+     "cores": 4,
+     "memory_gb": 12
+    },
+    "planned": {
+     "cores": 3.4,
+     "memory_gb": 6.1
+    },
+    "runs": 12
+   },
+   {
+    "type": "python-tests",
+    "title": "Python tests",
+    "resource_key": "full",
+    "project": "tools",
+    "declared": {
+     "cores": 4,
+     "memory_gb": 6
+    },
+    "planned": {
+     "cores": 2.9,
+     "memory_gb": 3.0
+    },
+    "runs": 19
+   },
+   {
+    "type": "iphone-build",
+    "title": "iPhone build",
+    "resource_key": "debug",
+    "project": "shop-app",
+    "declared": {
+     "cores": 6,
+     "memory_gb": 12
+    },
+    "planned": {
+     "cores": 5.1,
+     "memory_gb": 8.0
+    },
+    "runs": 9
+   }
+  ],
+  "days": [
+   {
+    "day": "2026-12-28",
+    "jobs": 14,
+    "busy_seconds": 9200,
+    "wait_seconds": 610
+   },
+   {
+    "day": "2026-12-29",
+    "jobs": 31,
+    "busy_seconds": 21400,
+    "wait_seconds": 3900
+   },
+   {
+    "day": "2026-12-30",
+    "jobs": 22,
+    "busy_seconds": 15100,
+    "wait_seconds": 1480
+   }
+  ]
+ },
+ "schedule": [
+  {
+   "name": "cleanup",
+   "title": "Daily cleanup",
+   "added_by": "this Mac",
+   "every_seconds": null,
+   "daily": [
+    "04:00"
+   ],
+   "held": null,
+   "cores": 1,
+   "memory_gb": 1,
+   "last": {
+    "job": 790,
+    "state": "succeeded",
+    "finished_at": 1798603800.0,
+    "seconds": 95,
+    "text": "6.2 GB freed"
+   },
+   "last_runs": [
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded",
+    "succeeded"
+   ],
+   "next_at": 1798687200.0
+  },
+  {
+   "name": "link-check",
+   "title": "Link check",
+   "added_by": "this Mac",
+   "every_seconds": 21600,
+   "daily": [],
+   "held": null,
+   "cores": 0.5,
+   "memory_gb": 0.5,
+   "last": {
+    "job": 801,
+    "state": "failed",
+    "finished_at": 1798647000.0,
+    "seconds": 41,
+    "text": "exit code 1: 3 links do not answer"
+   },
+   "last_runs": [
+    "failed",
+    "succeeded",
+    "succeeded",
+    "cancelled",
+    "succeeded",
+    "succeeded"
+   ],
+   "next_at": 1798668600.0
+  }
+ ]
+}
